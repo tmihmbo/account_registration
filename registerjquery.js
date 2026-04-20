@@ -72,10 +72,12 @@ $(document).ready(() => {
         $("#form_output").append("<p>Passwords match ✅</p>");
     }
 
-    // If all validations pass, display the email in the output area
     if (isValid) {
-        $("#form_output").append("<p>Email: " + email + "</p>");
+    window.location.href = "register_account.html";
     }
+ else {
+    $("#form_output").html("<p>Please fix errors above.</p>");
+}
 };
 
     /**
